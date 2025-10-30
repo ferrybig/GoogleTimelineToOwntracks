@@ -1,0 +1,33 @@
+{
+  "name": "google-timeline-to-owntracks",
+  "version": "1.0.0",
+  "description": "Ultra-fast converter from Google Timeline JSON to Owntracks .rec format",
+  "main": "main.js",
+  "type": "module",
+  "bin": {
+    "google-timeline-to-owntracks": "./main.js"
+  },
+  "files": [
+    "main.js",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node main.js",
+    "help": "node main.js --help"
+  },
+  "keywords": [
+    "google-timeline",
+    "owntracks",
+    "location",
+    "gps",
+    "converter",
+    "timeline",
+    "tracking",
+    "fast"
+  ],
+  "author": "Fernando",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
